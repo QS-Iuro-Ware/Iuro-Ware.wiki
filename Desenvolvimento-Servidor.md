@@ -2,7 +2,9 @@
 
 ## Licensa: AGPL3
 
-# Dependências de instalação: Compilador de Rust (https://rustup.rs/)
+# Dependências de instalação: 
+
+- Compilador de Rust (https://rustup.rs/)
 
 # Como instalar:
 
