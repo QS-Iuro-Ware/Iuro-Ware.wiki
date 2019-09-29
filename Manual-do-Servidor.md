@@ -15,4 +15,4 @@
 
 - Para deploy utilize `cargo build --release` e copie o binário gerado em `target/release/iuro-server-bin(.exe)?` para o destino (extensão varia dependendo do sistema)
    - Para cross-compilation refira à documentação da linguagem rust
-   - Ou utilize `https://github.com/clux/muslrust` caso esteja compilando para GNU/Linux em outra máquina
+   - Ou utilize `https://github.com/clux/muslrust` caso esteja compilando para GNU/Linux em outro sistema
