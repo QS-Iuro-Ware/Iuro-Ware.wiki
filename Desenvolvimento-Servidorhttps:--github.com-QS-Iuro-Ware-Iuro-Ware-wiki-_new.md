@@ -1,6 +1,6 @@
-# Linguagem: Rust
+## Linguagem: Rust
 
-# Licensa: AGPL3
+## Licensa: AGPL3
 
 # Dependências de instalação: Compilador de Rust (https://rustup.rs/)
 
