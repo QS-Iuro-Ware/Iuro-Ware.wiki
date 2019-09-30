@@ -13,12 +13,12 @@ O produto consiste em um ambiente para usuários conversarem e competirem em _mi
 No sistema, o usuário cria uma sala ou entra em uma já existente. Dentro da sala ele esperará ela conter mais outros 3 usuários. Quando a sala estiver cheia o primeiro jogo começa. As descrições dos jogos se encontra nos _Game Design Documents_ na wiki do projeto. A cada jogo um participante sai vencedor. Os jogos continuam acontecendo até os jogadores decidirem parar de jogar. Ao longo de toda a interação os participantes podem trocar mensagens no chat.
 
 
-## 4. Glossário
+## 3. Glossário
 * **_Minigame_** Um jogo. Em cada jogo 4 participantes competem entre si e 1 participante sai vitorioso.
 * **Sessão de Jogos** É um conjunto de jogos. Esses jogos são servidos continuamente para sala até os jogadores decidirem parar.
 * **Sala** É o local onde os usuários entram para conversar no chat e participarem da sessão de jogos.
 
-## 3. Requisitos Funcionais
+## 4. Requisitos Funcionais
 
 * **RF01** O sistema deve permitir que um usuário crie uma sala a partir de um identificador
 * **RF02** O sistema deve permitir que um usuário entre em uma sala quando ele fornece um identificador
@@ -31,7 +31,7 @@ No sistema, o usuário cria uma sala ou entra em uma já existente. Dentro da sa
 * **RF09** O sistema deve finalizar a sala para todos os usuário  quando um usuário sai dela
 * **RF10** O sistema deve mostrar o ranking final para os usuários quando uma sala é finalizada
 
-## 4. Requisitos Não Funcionais
+## 5. Requisitos Não Funcionais
 
 * **RNF01** O servidor sistema será construído em Rust
 * **RNF02** O _frontend_ do sistema será feito em Javascript
