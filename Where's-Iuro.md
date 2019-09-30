@@ -1,5 +1,5 @@
 # Resumo
-Minigame inspirado no jogo clássico _Where's Wally_, onde os jogadores precisam encontrar um personagem no meio de uma cena com diversos elementos. O diferencial desse pelo jogador só conseguir ver com clareza uma parte da imagem, precisando movimenta-la para a visualizar em sua totalidade.
+Minigame inspirado no jogo clássico _Onde está o Wally_, onde os jogadores precisam encontrar um personagem no meio de uma cena com diversos elementos. O diferencial desse pelo jogador só conseguir ver com clareza uma parte da imagem, precisando movimenta-la para a visualizar em sua totalidade.
 
 # Descrição de uma partida
 1. É mostrada, por poucos segundos, a uma imagem do personagem que irão procurar. Todos procurarão o mesmo personagem na mesma imagem.
