@@ -1,1 +1,1 @@
-Welcome to the Iuro-Ware wiki!
+![Cover image](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/cover.jpg)
