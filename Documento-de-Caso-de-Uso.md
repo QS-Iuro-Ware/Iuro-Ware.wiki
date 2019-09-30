@@ -1,5 +1,5 @@
 # Diagrama de Caso de Uso
-![Diagrama de Caso de Uso](docs/dcu.png)
+![Diagrama de Caso de Uso](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/dcu.png)
 
 # Criar uma sala
 1. Descrição  
