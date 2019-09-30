@@ -9,3 +9,5 @@
 * [Manual do Servidor](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Manual-do-Servidor)
 
 **Game Design Documents**
+
+* [Where's Iuro](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Where's-Iuro)
