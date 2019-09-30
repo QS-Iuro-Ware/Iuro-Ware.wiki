@@ -1,5 +1,5 @@
 # Diagrama de Caso de Uso
-![Diagrama de Caso de Uso](dcu.png)
+![Diagrama de Caso de Uso](docs/dcu.png)
 
 # Criar uma sala
 1. Descrição  
