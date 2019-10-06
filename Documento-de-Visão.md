@@ -33,6 +33,6 @@ No sistema, o usuário cria uma sala ou entra em uma já existente. Dentro da sa
 
 ## 5. Requisitos Não Funcionais
 
-* **RNF01** O servidor sistema será construído em Rust
-* **RNF02** O _frontend_ do sistema será feito em Javascript
+* **RNF01** O servidor do sistema será construído em Rust
+* **RNF02** O cliente do sistema será feito em Javascript
 
