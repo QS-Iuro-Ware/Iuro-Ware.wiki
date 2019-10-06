@@ -1,0 +1,1 @@
+![Diagrama de Classes](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/Classes-Diagram.png?raw=true)
