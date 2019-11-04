@@ -33,6 +33,11 @@ Sala já existir no sistema e o usuário possuir o identificador da sala.
     * 4.1.1 Usuário entra no sistema.
     * 4.1.2 Usuário escreve o identificador da sala.
     * 4.1.3 Usuário entra na sala.
+4.2. Alternativo: sala cheia  
+    * 4.2.1 Usuário entra no sistema.
+    * 4.2.2 Usuário escreve o identificador da sala.
+    * 4.2.3 O sistema verifica que sala está cheia: sala já possui 4 usuários.
+    * 4.2.3 Usuário não entra na sala
 
 ## Olhar o ranking
 1. Descrição  
@@ -62,6 +67,13 @@ Usuário estar numa sala com outros três jogadores.
     * 4.1.4 Usuário indica que quer começar o jogo.
     * 4.1.5 Usuário espera os outros três jogadores indicarem que querem começar o jogo.
     * 4.1.6 Sistema começa a sessão.
+4.2. Alternativo: algum usuário não indica intenção de iniciar o jogo
+    * 4.2.1 Usuário entra no sistema.
+    * 4.2.2 Usuário entra numa sala.
+    * 4.2.3 Usuário espera outros três jogadores entrarem.
+    * 4.2.4 Usuário indica que quer começar o jogo.
+    * 4.2.5 Algum usuário não indica que quer começar o jogo.
+    * 4.2.6 Sistema não começa a sessão.
 
 ## Conversar no chat
 1. Descrição  
