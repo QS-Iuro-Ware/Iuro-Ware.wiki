@@ -1,6 +1,13 @@
 # Diagrama de Caso de Uso
 ![Diagrama de Caso de Uso](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/dcu.png)
 
+## Introdução e Glossário
+Esse documento descreve os casos de uso do projeto Iuro Ware. Para mais ampla compreensão do sistema referir aos documentos e diagramas presentes na Wiki desse projeto.
+* **_Minigame_** Um jogo. Em cada jogo 4 participantes competem entre si e 1 participante sai vitorioso.
+* **Sessão de Jogos** É um conjunto de jogos. Esses jogos são servidos continuamente para sala até os jogadores decidirem parar.
+* **Sala** É o local onde os usuários entram para conversar no chat e participarem da sessão de jogos.
+* **Ranking** Tabela que mostra os usuários da sala e suas respectivas pontuações nos jogos
+
 ## Criar uma sala
 1. Descrição  
 Criar uma sala com identificador que não esteja sendo usado.
