@@ -6,7 +6,11 @@
 
 * [Documento de Casos de Uso](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Documento-de-Caso-de-Uso)
 
+* [Documento de Inspeção de Caso de Uso](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/Documento%20de%20Inspe%C3%A7%C3%A3o%20de%20Caso%20de%20Uso.pdf)
+
 * [Diagrama de Classes](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Diagrama-de-Classes)
+
+* [Diagrama de Processo](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/diagrama-de-processo.png)
 
 * [Manual do Servidor](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Manual-do-Servidor)
 
