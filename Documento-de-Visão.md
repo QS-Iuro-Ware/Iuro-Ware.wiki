@@ -4,7 +4,7 @@ Integrantes do Grupo: Antonio Kós, Iuri Costermani, Paulo Sanz e Victor Bustama
 
 ## 1. Introdução
 
-O projeto Iuro Ware é um trabalho feito por estudantes da disciplina Qualidade De Software do curso de Engenharia de Computação na Universidade Federal do Rio de Janeiro. Buscamos com esse trabalho aprender sobre as técnicas de engenharia de software, organização de processos e atividades e qualidade de software .
+O projeto Iuro Ware é um trabalho feito por estudantes da disciplina Qualidade De Software do curso de Engenharia de Computação na Universidade Federal do Rio de Janeiro. Buscamos com esse trabalho aprender sobre as técnicas de engenharia de software, organização de processos e atividades e qualidade de software.
 
 ## 2. Visão Global do Produto
 
