@@ -15,3 +15,5 @@
 * [Where's Iuro](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Where's-Iuro)
 
 * [Pedra, Papiuro e Tesoura](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Pedra,-Papiuro-e-Tesoura)
+
+* [Find The Right Iuro](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Find-The-Right-Iuro)
