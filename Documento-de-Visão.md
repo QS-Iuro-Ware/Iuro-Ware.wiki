@@ -19,7 +19,7 @@ Com o objetivo de criar um ambiente lúdico e divertido para os usuários optamo
 * **_Minigame_** Um jogo. Em cada jogo 4 participantes competem entre si e 1 participante sai vitorioso.
 * **Sessão de Jogos** É um conjunto de jogos. Esses jogos são servidos continuamente para sala até os jogadores decidirem parar.
 * **Sala** É o local onde os usuários entram para conversar no chat e participarem da sessão de jogos.
-* **Ranking** Tabela que mostra os usuários da sala e suas respectivas pontuações nos jogos
+* **Ranking** Tabela que mostra os usuários da sala e suas respectivas pontuações nos jogos.
 
 ## 4. Requisitos Funcionais
 
