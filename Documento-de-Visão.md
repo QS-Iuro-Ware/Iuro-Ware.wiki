@@ -12,6 +12,8 @@ O produto consiste em um ambiente para usuários conversarem e competirem em _mi
 
 No sistema, o usuário cria uma sala ou entra em uma já existente. Dentro da sala ele esperará ela conter mais outros 3 usuários. Quando a sala estiver cheia o primeiro jogo começa. As descrições dos jogos se encontra nos _Game Design Documents_ na wiki do projeto. A cada jogo um participante sai vencedor. Os jogos continuam acontecendo até os jogadores decidirem parar de jogar. Ao longo de toda a interação os participantes podem trocar mensagens no chat.
 
+Com o objetivo de criar um ambiente lúdico e divertido para os usuários optamos por utilizar uma estética de websites dos anos 90 e início dos anos 2000 para o nosso projeto. Dessa forma podemos brincar com um humor referencial e nostálgico, evocando memórias positivas, e com um humor absurdista, criando uma aplicação misturando elementos atuais e exageradamente ultrapassados.
+
 
 ## 3. Glossário
 * **_Minigame_** Um jogo. Em cada jogo 4 participantes competem entre si e 1 participante sai vitorioso.
