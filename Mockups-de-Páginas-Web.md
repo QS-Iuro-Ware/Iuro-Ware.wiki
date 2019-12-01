@@ -5,3 +5,6 @@ Essa página contém os mockups das páginas que serão implementadas no projeto
 
 ## Tela de Sala
 ![Tela de Sala](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/room-screen-mock.jpg)
+
+## Componente de Início de Jogo e de Ranking
+![Componente de Início de Jogo e de Ranking](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/mockup-start-leaderboard.png)
