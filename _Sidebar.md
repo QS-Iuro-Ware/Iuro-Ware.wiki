@@ -10,7 +10,7 @@
 
 * [Diagrama de Classes](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Diagrama-de-Classes)
 
-* [Diagrama de Processo](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/diagrama-de-processo.png)
+* [Instanciação de Processo](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/processo.png)
 
 * [Mockup de Telas](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Mockups-de-P%C3%A1ginas-Web)
 
@@ -22,4 +22,8 @@
 
 * [Pedra, Papiuro e Tesoura](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Pedra,-Papiuro-e-Tesoura)
 
+* [Mockup Pedra, Papiuro e Tesoura](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/mockup-papiuro.png)
+
 * [Find The Right Iuro](https://github.com/QS-Iuro-Ware/Iuro-Ware/wiki/Find-The-Right-Iuro)
+
+* [Mockup Find The Right Iuro](https://github.com/QS-Iuro-Ware/Iuro-Ware/blob/master/docs/mockup-right.png)
