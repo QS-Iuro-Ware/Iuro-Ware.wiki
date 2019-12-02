@@ -9,6 +9,10 @@ __Legenda dos Status__:
     <th><b>Em conformidade</b></th>
   </tr>
   <tr>
+    <th>⚠</th>
+    <th><b>Conformidade Parcial</b></th>
+  </tr>
+  <tr>
     <th>❌</th>
     <th><b>Sem conformidade</b></th>
   </tr>
@@ -262,7 +266,7 @@ __Legenda dos Status__:
     <td><b>GCO 1</b></td>
     <td>Um Sistema de Gerência de Configuração é estabelecido e mantido</td>
     <td>✔</td>
-    <td>-</td>
+    <td>Todo sistema está em um projeto _Cargo_ desde o início</td>
   </tr>
   <tr>
     <td><b>GCO 2</b></td>
@@ -274,13 +278,13 @@ __Legenda dos Status__:
     <td><b>GCO 3</b></td>
     <td>Os  itens  de  configuração sujeitos  a  um  controle  formal  são  colocados sob baseline</td>
     <td>✔</td>
-    <td>-</td>
+    <td>O readme do projeto e outras documentações</td>
   </tr>
   <tr>
     <td><b>GCO 4</b></td>
-    <td>A  situação  dos  itens  de  configuração  e  das baselinesé  registrada  ao longo do tempo e disponibilizada</td>
+    <td>A  situação  dos  itens  de  configuração  e  das baselines é  registrada  ao longo do tempo e disponibilizada</td>
     <td>✔</td>
-    <td>-</td>
+    <td>GIT e Projeto no github</td>
   </tr>
   <tr>
     <td><b>GCO 5</b></td>
@@ -297,8 +301,8 @@ __Legenda dos Status__:
   <tr>
     <td><b>GCO 7</b></td>
     <td>Auditorias    de    configuração    são    realizadas    objetivamente    para assegurar   que   as baselinese   os   itens   de   configuração   estejam íntegros, completos e consistentes</td>
-    <td>✔</td>
-    <td>-</td>
+    <td>❌</td>
+    <td>Não realizamos auditorias</td>
   </tr>
 </table>
 
@@ -314,7 +318,7 @@ __Legenda dos Status__:
 
   <tr>
     <td><b>GQA 1</b></td>
-    <td>Aaderência  dos  produtos  de  trabalho  aos  padrões,  procedimentos  e requisitos  aplicáveis  é  avaliada  objetivamente,  antes  dos  produtos serem entregues e em marcos predefinidos ao longo do ciclo de vida do projeto</td>
+    <td>A aderência  dos  produtos  de  trabalho  aos  padrões,  procedimentos  e requisitos  aplicáveis  é  avaliada  objetivamente,  antes  dos  produtos serem entregues e em marcos predefinidos ao longo do ciclo de vida do projeto</td>
     <td>✔</td>
     <td>-</td>
   </tr>
