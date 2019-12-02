@@ -37,7 +37,7 @@ __Legenda dos Status__:
     <td><b>GPR 1</b></td>
     <td>O escopo do trabalho para o projeto é definido</td>
     <td>✔</td>
-    <td>-</td>
+    <td>As primeiras reuniões de projeto estabeleceram isso</td>
   </tr>
   <tr>
     <td><b>GPR 2</b></td>
@@ -49,31 +49,31 @@ __Legenda dos Status__:
     <td><b>GPR 3</b></td>
     <td>O modelo e as fases do ciclo de vida do projeto são definidos</td>
     <td>✔</td>
-    <td>-</td>
+    <td>O número de fases foi definida pelo professor, planejamos as etapas projeto e implementação cumprindo esse requisito</td>
   </tr>
   <tr>
     <td><b>GPR 4</b></td>
     <td>O esforço e o custo para a execução das tarefas e dos produtos de trabalho são estimados com base em dados históricos ou referências técnicas</td>
     <td>✔</td>
-    <td>-</td>
+    <td>Estimamos com base na experiência de trabalho dos membros da equipe</td>
   </tr>
   <tr>
     <td><b>GPR 5</b></td>
     <td>O  orçamento  e  o  cronograma  do  projeto,  incluindo  a  definição  de marcos e pontos de controle, são estabelecidos e mantidos</td>
-    <td>✔</td>
-    <td>-</td>
+    <td>⚠</td>
+    <td>Modificamos o prazo de algumas tarefas, mas o projeto em sua maioria manteve sua estrutura projetada</td>
   </tr>
   <tr>
     <td><b>GPR 6</b></td>
     <td>Os  riscos  do  projeto  são  identificados  e  o  seu  impacto,  probabilidade de   ocorrência   e   prioridade   de   tratamento   são   determinados   e documentados</td>
-    <td>✔</td>
-    <td>-</td>
+    <td>❌</td>
+    <td>Não fizemos nenhuma análise profunda dos riscos</td>
   </tr>
   <tr>
     <td><b>GPR 7</b></td>
     <td>Os  recursos  humanos  para  o  projeto  são  planejados  considerando  o perfil e o conhecimento necessários para executá-lo</td>
     <td>✔</td>
-    <td>-</td>
+    <td>Os membros da equipe estavam definidos desde o início e o projeto foi xoncebido considerando esse fato</td>
   </tr>
   <tr>
     <td><b>GPR 8</b></td>
@@ -85,7 +85,7 @@ __Legenda dos Status__:
     <td><b>GPR 9</b></td>
     <td>Os dados relevantes do projeto são identificados e planejados quanto à forma  de  coleta,  armazenamento  e  distribuição.  Um  mecanismo  é estabelecido  para  acessá-los,  incluindo,  se  pertinente,  questões  de privacidade e segurança</td>
     <td>✔</td>
-    <td>-</td>
+    <td>Wiki e readme, além da documentação implícita gerada pelo rust</td>
   </tr>
   <tr>
     <td><b>GPR 10</b></td>
@@ -103,7 +103,7 @@ __Legenda dos Status__:
     <td><b>GPR 12</b></td>
     <td>O   Plano   do   Projeto   é   revisado   com   todos   os   interessados   e o compromisso com ele é obtido e mantido</td>
     <td>✔</td>
-    <td>-</td>
+    <td>Haviam encontros esporádicos de alinhamento nesse sentido</td>
   </tr>
   <tr>
     <td><b>GPR 13</b></td>
@@ -119,9 +119,9 @@ __Legenda dos Status__:
   </tr>
   <tr>
     <td><b>GPR 15</b></td>
-    <td> Os riscos são monitorados em relação ao planejado</td>
-    <td>✔</td>
-    <td>-</td>
+    <td>Os riscos são monitorados em relação ao planejado</td>
+    <td>❌</td>
+    <td>Não analisamos riscos</td>
   </tr>
   <tr>
     <td><b>GPR 16</b></td>
@@ -162,7 +162,7 @@ __Legenda dos Status__:
     <td><b>GRE 1</b></td>
     <td>O   entendimento   dos   requisitos   é   obtido   junto   aos   fornecedores de requisitos</td>
     <td>✔</td>
-    <td>-</td>
+    <td>Requisitos também foram gerados pela equipe, com concordância do professor</td>
   </tr>
   <tr>
     <td><b>GRE 2</b></td>
@@ -266,7 +266,7 @@ __Legenda dos Status__:
     <td><b>GCO 1</b></td>
     <td>Um Sistema de Gerência de Configuração é estabelecido e mantido</td>
     <td>✔</td>
-    <td>Todo sistema está em um projeto _Cargo_ desde o início</td>
+    <td>Todo sistema está em um projeto <i>Cargo</i> desde o início</td>
   </tr>
   <tr>
     <td><b>GCO 2</b></td>
