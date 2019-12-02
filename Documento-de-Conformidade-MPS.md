@@ -156,7 +156,7 @@ __Legenda dos Status__:
   </tr>
   <tr>
     <td><b>GRE 1</b></td>
-    <td>O   entendimento   dos   requisitos   é   obtido   junto   aos   fornecedoresde requisitos</td>
+    <td>O   entendimento   dos   requisitos   é   obtido   junto   aos   fornecedores de requisitos</td>
     <td>✔</td>
     <td>-</td>
   </tr>
@@ -200,50 +200,50 @@ __Legenda dos Status__:
   </tr>
   <tr>
     <td><b>AQU 1</b></td>
-    <td>As necessidades de aquisição, as metas, os critérios de aceitação do produto, os tipos e a estratégia de aquisição sãodefinidos</td>
+    <td>As necessidades de aquisição, as metas, os critérios de aceitação do produto, os tipos e a estratégia de aquisição são definidos</td>
     <td>✔</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>AQU 2</b></td>
     <td>Os  critérios  de  seleção  do  fornecedor  são  estabelecidos  e  usados para avaliar os potenciais fornecedores</td>
-    <td>✔</td>
-    <td>-</td>
+    <td>🔘</td>
+    <td>Não possuimos fornecedores</td>
   </tr>
   <tr>
     <td><b>AQU 3</b></td>
     <td>O  fornecedor  é  selecionado  com  base  na  avaliação  das  propostas  e dos critérios estabelecidos</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>AQU 4</b></td>
     <td>Um acordo que expresse claramente as expectativas, responsabilidades   e   obrigações   de   ambas   as   partes   (cliente   e fornecedor) é estabelecido e negociado entre elas</td>
-    <td>✔</td>
-    <td>-</td>
+    <td>🔘</td>
+    <td>Não estabelecemos nenhuma relação com fornecedores</td>
   </tr>
   <tr>
     <td><b>AQU 5</b></td>
     <td>Um  produto  que  satisfaça  a  necessidade  expressa  pelo  cliente  é adquirido baseado na análise dos potenciais candidatos</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>AQU 6</b></td>
     <td>A  aquisição  é  monitorada  de  forma  que  as  condições  especificadas sejam  atendidas,  tais  como  custo,  cronograma  e  qualidade,  gerando ações corretivas quando necessário</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>AQU 7</b></td>
     <td>O  produto  é  entregue  e  avaliado  em  relação  ao  acordado  e  os resultados são documentados</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>AQU 8</b></td>
     <td>O produto adquirido é incorporado ao projeto, caso pertinente</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
 </table>
