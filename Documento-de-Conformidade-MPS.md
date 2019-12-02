@@ -320,7 +320,7 @@ __Legenda dos Status__:
     <td><b>GQA 1</b></td>
     <td>A aderência  dos  produtos  de  trabalho  aos  padrões,  procedimentos  e requisitos  aplicáveis  é  avaliada  objetivamente,  antes  dos  produtos serem entregues e em marcos predefinidos ao longo do ciclo de vida do projeto</td>
     <td>✔</td>
-    <td>-</td>
+    <td>Analises eram realizadas com ajuda das ferramentas do ecossisema Rust</td>
   </tr>
   <tr>
     <td><b>GQA 2</b></td>
@@ -338,11 +338,13 @@ __Legenda dos Status__:
     <td><b>GQA 4</b></td>
     <td>Ações  corretivas  para  as  não-conformidades  são  estabelecidas  e acompanhadas  até  as  suas  efetivas  conclusões.  Quando  necessário, o   escalamento   das   ações   corretivas   para   níveis   superiores   é realizado, de forma a garantir sua solução</td>
     <td>✔</td>
-    <td>-</td>
+    <td>Escalação nunca ocorreu, o processo de desenvolvimento foi tranquilo</td>
   </tr>
 </table>
 
 ### Gerência de Portfólio de Projetos - GPP
+
+__Como a equipe se envolveu em apenas esse projeto, a parte de gerenciamento de portfólio não é aplicável a esse processo.__
 
 <table>
   <tr>
@@ -355,49 +357,49 @@ __Legenda dos Status__:
   <tr>
     <td><b>GPP 1</b></td>
     <td>As oportunidades de negócio, as necessidades e os investimentos são identificados, qualificados, priorizados e selecionados em relação aos objetivos estratégicos da organização por meio de critérios objetivos</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>GPP 2</b></td>
     <td>Os  recursos  e  orçamentos  para  cada  projeto  são  identificados  e alocados</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>GPP 3</b></td>
     <td>A responsabilidade e autoridade pelo gerenciamento dos projetos são estabelecidas</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>GPP 4</b></td>
     <td>O portfólio é monitorado em relação aos critérios que foram utilizados para a priorização</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
    <tr>
     <td><b>GPP 5</b></td>
     <td>Ações para corrigir desvios no portfólio e para prevenir a repetição dos problemas    identificados    são    estabelecidas,    implementadas    e acompanhadas até a sua conclusão</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>GPP 6</b></td>
     <td>Os  conflitos  sobre  recursos  entre  projetos  são  tratados  e  resolvidos, de acordo com os critérios utilizados para a priorização</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>GPP 7</b></td>
-    <td>Projetos  que  atendem  aosacordos  e  requisitos  que  levaram  à  sua aprovação  são  mantidos,  e  os  que  não  atendem  são  redirecionados ou cancelados</td>
-    <td>✔</td>
+    <td>Projetos  que  atendem  aos acordos  e  requisitos  que  levaram  à  sua aprovação  são  mantidos,  e  os  que  não  atendem  são  redirecionados ou cancelados</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
   <tr>
     <td><b>GPP 8</b></td>
     <td>A  situação  do  portfólio  de  projetos  é  comunicada  para  as  partes interessadas,  com  periodicidade  definida  ou  quando  o  portfólio  for alterado</td>
-    <td>✔</td>
+    <td>🔘</td>
     <td>-</td>
   </tr>
 </table>
@@ -415,13 +417,13 @@ __Legenda dos Status__:
     <td><b>MED 1</b></td>
     <td>Objetivos   de   medição   são  estabelecidos   e  mantidos   a  partir  dos objetivos   de   negócio   da   organização   e   das   necessidades   de informação de processos técnicos e gerenciais</td>
     <td>✔</td>
-    <td>-</td>
+    <td>O professor avisou que acompanharia métricas do projeto durante o desenvolvimento</td>
   </tr>
   <tr>
     <td><b>MED 2</b></td>
     <td>Um  conjunto  adequado  de  medidas,  orientado  pelos  objetivos  de medição,  é  identificado  e  definido,  priorizado,  documentado,  revisado e, quando pertinente, atualizado</td>
-    <td>✔</td>
-    <td>-</td>
+    <td>⚠</td>
+    <td>Geramos apenas as métricas instrínsecas que o github expunha</td>
   </tr>
   <tr>
     <td><b>MED 3</b></td>
